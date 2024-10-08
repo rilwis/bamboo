@@ -89,6 +89,18 @@ Bamboo CSS provides the following CSS variables for theming:
 }
 ```
 
+When creating custom themes, consider changing certain variables in the dark mode version as well:
+```css
+@media (prefers-color-scheme: dark) {
+	:root {
+		--b-txt: #eceff4;
+		--b-bg-1: #2e3440;
+		--b-bg-2: #3b4252;
+		--b-line: #3b4252;
+	}
+}
+```
+
 All CSS variables are prefixed with `--b-` so it's safe to use Bamboo CSS with your existing websites.
 
 ## Credits
